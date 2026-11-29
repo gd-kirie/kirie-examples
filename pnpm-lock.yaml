@@ -208,8 +208,8 @@ catalogs:
       specifier: ^6.0.3
       version: 6.0.3
     typescript-to-gdscript:
-      specifier: ^0.1.14
-      version: 0.1.14
+      specifier: ^0.1.15
+      version: 0.1.15
     vite:
       specifier: ^8.4.0
       version: 8.4.0
@@ -301,7 +301,7 @@ importers:
         version: 6.0.3
       typescript-to-gdscript:
         specifier: 'catalog:'
-        version: 0.1.14(typescript@6.0.3)
+        version: 0.1.15(typescript@6.0.3)
       vite:
         specifier: 'catalog:'
         version: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
@@ -3000,8 +3000,8 @@ packages:
     resolution: {integrity: sha512-XleUoc9uwGXqjWwXaUTZAmzMcFZ5858QA2vvx1Ur5xIcixXIP+8LnFDgRplU30us6teqdlskFfu+ae4K79Ooew==}
     engines: {node: '>= 0.8.0'}
 
-  typescript-to-gdscript@0.1.14:
-    resolution: {integrity: sha512-/bljZ5+L1wFMI9vrG9va2JNNyPvxqnOHfr6ZZoO0LqcykokLOgqG1NdJclEictgFv45s28s+8ij2CAyn9yMXLw==}
+  typescript-to-gdscript@0.1.15:
+    resolution: {integrity: sha512-67l5wBCp3jYVrHfPzFpTYRBwfDIqofbYhlUaJIei43NR9z579oCmPayeY3qBMbycZUdV9AcpfvGWEgfcMdSK/Q==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -5994,7 +5994,7 @@ snapshots:
     dependencies:
       prelude-ls: 1.2.1
 
-  typescript-to-gdscript@0.1.14(typescript@6.0.3):
+  typescript-to-gdscript@0.1.15(typescript@6.0.3):
     dependencies:
       chokidar: 4.0.3
       commander: 13.1.0
