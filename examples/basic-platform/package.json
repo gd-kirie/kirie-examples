@@ -12,18 +12,18 @@
     "@gd-kirie/ipc": "0.16.0",
     "@gd-kirie/ipc-eventa": "0.16.0",
     "@gd-kirie/platform": "0.16.0",
-    "@proj-airi/ui": "0.15.5",
+    "@proj-airi/ui": "0.16.0",
     "@vueuse/core": "15.1.0",
     "vue": "3.5.47"
   },
   "devDependencies": {
     "@proj-airi/unocss-preset-chromatic": "2.0.1",
-    "@unocss/reset": "66.13.0",
+    "@unocss/reset": "66.13.1",
     "@vitejs/plugin-vue": "6.1.1",
     "kirie": "0.16.0",
     "typescript": "catalog:",
-    "unocss": "66.13.0",
+    "unocss": "66.13.1",
     "vite": "catalog:",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.0"
   }
 }
