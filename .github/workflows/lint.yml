@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: jdx/mise-action@v3
         with:
-          install_args: node pnpm dotnet
+          install_args: --locked node pnpm dotnet
           cache: true
       - name: Install dependencies
         run: mise x -- pnpm install --frozen-lockfile
