@@ -23,13 +23,13 @@ catalog:
 minimumReleaseAgeExclude:
   - 'typescript-to-gdscript@0.1.15'
   - 'vite@8.4.2'
-  - '@gd-kirie/build@0.16.0'
-  - '@gd-kirie/ipc-eventa@0.16.0'
-  - '@gd-kirie/ipc@0.16.0'
+  - '@gd-kirie/build@0.17.0'
+  - '@gd-kirie/ipc-eventa@0.17.0'
+  - '@gd-kirie/ipc@0.17.0'
   - '@gd-kirie/tray@0.15.0'
-  - kirie@0.16.0
+  - kirie@0.17.0
   - '@gd-kirie/notifications@0.15.0'
-  - '@gd-kirie/platform@0.16.0'
+  - '@gd-kirie/platform@0.17.0'
   - '@gd-kirie/qr@0.15.0'
   - '@proj-airi/ui@0.16.0'
   - '@vitejs/plugin-vue@6.1.1'

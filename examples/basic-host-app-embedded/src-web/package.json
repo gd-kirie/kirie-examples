@@ -8,8 +8,8 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@gd-kirie/ipc": "0.16.0",
-    "@gd-kirie/ipc-eventa": "0.16.0",
+    "@gd-kirie/ipc": "0.17.0",
+    "@gd-kirie/ipc-eventa": "0.17.0",
     "@moeru/eventa": "catalog:"
   },
   "devDependencies": {
