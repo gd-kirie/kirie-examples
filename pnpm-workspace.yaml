@@ -14,7 +14,7 @@ catalog:
   "@types/node": ^26.6.12
   bumpp: ^12.3.0
   execa: ^10.2.1
-  eslint: ^10.16.0
+  eslint: ^10.17.0
   eslint-plugin-format: ^2.0.1
   typescript: ^6.0.3
   typescript-to-gdscript: ^0.1.15
@@ -46,7 +46,7 @@ minimumReleaseAgeExclude:
   - '@vue/runtime-dom@3.5.47'
   - '@vue/server-renderer@3.5.47'
   - '@vue/shared@3.5.47'
-  - 'eslint@10.16.0'
+  - eslint@10.16.0 || 10.17.0
   - '@eslint/config-array@0.23.7'
   - '@unocss/autocomplete@66.14.0'
   - '@unocss/cli@66.14.0'
@@ -81,3 +81,4 @@ minimumReleaseAgeExclude:
   - '@volar/language-service@2.4.33'
   - '@volar/source-map@2.4.33'
   - '@volar/typescript@2.4.33'
+  - eslint-scope@9.1.3
