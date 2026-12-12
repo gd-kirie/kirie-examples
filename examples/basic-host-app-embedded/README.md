@@ -63,9 +63,11 @@ Godot's .NET iOS exporter still owns the PCK and NativeAOT XCFramework.
 This is not a multi-engine LibGodot API. One process owns one Godot engine and
 one current Godot view controller.
 
-This example stays on `net10.0` with `Godot.NET.Sdk/4.7.2` because the Godot
-fork's `ios_embed_dotnet` NuGet packages and iOS NativeAOT runtime packs are built
-for .NET 10. Its iOS NativeAOT export is part
+This example targets `net11.0` with `Godot.NET.Sdk/4.7.2` because
+`GdKirie.EventaAdapter` 0.17.0 targets `net11.0`. The Godot fork's
+`ios_embed_dotnet` NuGet packages and iOS NativeAOT runtime packs are built for
+.NET 10, so the embedded iOS NativeAOT export still needs a .NET 10-compatible
+setup. Its iOS NativeAOT export is part
 of the runtime verification, not inferred from the desktop Eventa example.
 
 The adapter's NuGet package supplies its source bridge through `contentFiles`. The scene still owns one `KirieNode`, while

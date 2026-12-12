@@ -11,10 +11,10 @@ allowBuilds:
 catalog:
   "@antfu/eslint-config": ^10.0.0
   "@moeru/eventa": ^1.0.2
-  "@types/node": ^26.6.11
+  "@types/node": ^26.6.12
   bumpp: ^12.3.0
   execa: ^10.2.1
-  eslint: ^10.16.0
+  eslint: ^10.17.0
   eslint-plugin-format: ^2.0.1
   typescript: ^6.0.3
   typescript-to-gdscript: ^0.1.15
@@ -23,13 +23,13 @@ catalog:
 minimumReleaseAgeExclude:
   - 'typescript-to-gdscript@0.1.15'
   - 'vite@8.4.2'
-  - '@gd-kirie/build@0.17.0'
-  - '@gd-kirie/ipc-eventa@0.17.0'
-  - '@gd-kirie/ipc@0.17.0'
+  - '@gd-kirie/build@0.16.0 || 0.17.0'
+  - '@gd-kirie/ipc-eventa@0.16.0 || 0.17.0'
+  - '@gd-kirie/ipc@0.16.0 || 0.17.0'
   - '@gd-kirie/tray@0.15.0'
-  - kirie@0.17.0
+  - kirie@0.16.0 || 0.17.0
   - '@gd-kirie/notifications@0.15.0'
-  - '@gd-kirie/platform@0.17.0'
+  - '@gd-kirie/platform@0.16.0 || 0.17.0'
   - '@gd-kirie/qr@0.15.0'
   - '@proj-airi/ui@0.16.0'
   - '@vitejs/plugin-vue@6.1.1'
@@ -46,7 +46,7 @@ minimumReleaseAgeExclude:
   - '@vue/runtime-dom@3.5.47'
   - '@vue/server-renderer@3.5.47'
   - '@vue/shared@3.5.47'
-  - 'eslint@10.16.0'
+  - eslint@10.16.0 || 10.17.0
   - '@eslint/config-array@0.23.7'
   - '@unocss/autocomplete@66.14.0'
   - '@unocss/cli@66.14.0'
@@ -76,8 +76,9 @@ minimumReleaseAgeExclude:
   - '@vueuse/core@15.1.0'
   - '@vueuse/metadata@15.1.0'
   - '@vueuse/shared@15.1.0'
-  - '@types/node@26.6.11'
+  - '@types/node@26.6.11 || 26.6.12'
   - '@volar/language-core@2.4.33'
   - '@volar/language-service@2.4.33'
   - '@volar/source-map@2.4.33'
   - '@volar/typescript@2.4.33'
+  - eslint-scope@9.1.3
