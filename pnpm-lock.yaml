@@ -318,8 +318,8 @@ importers:
         specifier: 0.17.0
         version: 0.17.0(h3@2.0.7(crossws@0.4.15(srvx@1.0.6)))
       '@proj-airi/ui':
-        specifier: 0.16.0
-        version: 0.16.0(typescript@6.0.3)
+        specifier: 0.16.1
+        version: 0.16.1(typescript@6.0.3)
       '@vueuse/core':
         specifier: 15.1.0
         version: 15.1.0(vue@3.5.47(typescript@6.0.3))
@@ -383,8 +383,8 @@ importers:
         specifier: 0.15.0
         version: 0.15.0(@types/node@26.6.12)(h3@2.0.7(crossws@0.4.15(srvx@1.0.6)))(jiti@2.7.0)(yaml@2.9.1)
       '@proj-airi/ui':
-        specifier: 0.16.0
-        version: 0.16.0(typescript@6.0.3)
+        specifier: 0.16.1
+        version: 0.16.1(typescript@6.0.3)
       vue:
         specifier: 3.5.47
         version: 3.5.47(typescript@6.0.3)
@@ -426,8 +426,8 @@ importers:
         specifier: 0.15.0
         version: 0.15.0(@types/node@26.6.12)(h3@2.0.7(crossws@0.4.15(srvx@1.0.6)))(jiti@2.7.0)(yaml@2.9.1)
       '@proj-airi/ui':
-        specifier: 0.16.0
-        version: 0.16.0(typescript@6.0.3)
+        specifier: 0.16.1
+        version: 0.16.1(typescript@6.0.3)
       vue:
         specifier: 3.5.47
         version: 3.5.47(typescript@6.0.3)
@@ -472,8 +472,8 @@ importers:
         specifier: 'catalog:'
         version: 1.0.2(h3@2.0.7(crossws@0.4.15(srvx@1.0.6)))
       '@proj-airi/ui':
-        specifier: 0.16.0
-        version: 0.16.0(typescript@6.0.3)
+        specifier: 0.16.1
+        version: 0.16.1(typescript@6.0.3)
       vue:
         specifier: 3.5.47
         version: 3.5.47(typescript@6.0.3)
@@ -1103,8 +1103,8 @@ packages:
   '@proj-airi/chromatic@2.0.1':
     resolution: {integrity: sha512-CTZMkkqYEpUdWM1eFqQcJE2FdFKWY7NyrNYfzD4908GYcSVQaJAliVTEGVajxUfOJP0aD13BSyN7vo1PmsuW/g==}
 
-  '@proj-airi/ui@0.16.0':
-    resolution: {integrity: sha512-D23e63AtUBgugZqn01jYD1CExnSOuaRjJw6mE9zOTzd/zoBzIfSspjW+bPIeCRUuxnUTCvmPFLzfLEJVMIXikA==}
+  '@proj-airi/ui@0.16.1':
+    resolution: {integrity: sha512-YMKzQ6r5D1WU/odLgKz9N9wk5cCFaltpe9ljykzwolPXAzcrE7oXLuAcdXzjVvPY1k9SLIN2oEcnXhM4YSfXng==}
 
   '@proj-airi/unocss-preset-chromatic@2.0.1':
     resolution: {integrity: sha512-mXzCMxkO5113nhlG4dILCnh3WZgWBn45TEG5tQJzcOSpgqVmJNM9nLbLzB+JDDZ2sMXAo77WrRqSbvWoOlCWbQ==}
@@ -3734,7 +3734,7 @@ snapshots:
     dependencies:
       culori: 4.0.2
 
-  '@proj-airi/ui@0.16.0(typescript@6.0.3)':
+  '@proj-airi/ui@0.16.1(typescript@6.0.3)':
     dependencies:
       '@moeru/std': 0.1.0-beta.17
       '@vueuse/core': 14.4.0(vue@3.5.47(typescript@6.0.3))
