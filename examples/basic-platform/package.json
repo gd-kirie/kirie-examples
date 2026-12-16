@@ -12,7 +12,7 @@
     "@gd-kirie/ipc": "0.17.0",
     "@gd-kirie/ipc-eventa": "0.17.0",
     "@gd-kirie/platform": "0.17.0",
-    "@proj-airi/ui": "0.16.1",
+    "@proj-airi/ui": "0.16.2",
     "@vueuse/core": "15.1.0",
     "vue": "3.5.47"
   },
@@ -24,6 +24,6 @@
     "typescript": "catalog:",
     "unocss": "66.14.0",
     "vite": "catalog:",
-    "vue-tsc": "3.4.1"
+    "vue-tsc": "3.4.2"
   }
 }
