@@ -13,16 +13,16 @@
     "@gd-kirie/ipc-eventa": "0.17.0",
     "@gd-kirie/notifications": "0.15.0",
     "@proj-airi/ui": "0.16.2",
-    "vue": "3.5.47"
+    "vue": "3.5.48"
   },
   "devDependencies": {
     "@proj-airi/unocss-preset-chromatic": "2.0.1",
     "@unocss/reset": "66.14.0",
-    "@vitejs/plugin-vue": "6.1.1",
+    "@vitejs/plugin-vue": "6.1.2",
     "kirie": "0.17.0",
     "typescript": "catalog:",
     "unocss": "66.14.0",
     "vite": "catalog:",
-    "vue-tsc": "3.4.2"
+    "vue-tsc": "3.4.3"
   }
 }
