@@ -14,7 +14,7 @@
     "@gd-kirie/platform": "0.17.0",
     "@proj-airi/ui": "0.17.2",
     "@vueuse/core": "15.1.0",
-    "vue": "3.5.48"
+    "vue": "3.5.49"
   },
   "devDependencies": {
     "@proj-airi/unocss-preset-chromatic": "2.0.1",
