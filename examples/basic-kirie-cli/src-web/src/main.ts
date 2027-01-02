@@ -2,8 +2,8 @@ import { onTextReceived, sendText } from "@gd-kirie/ipc";
 
 import "./style.css";
 
-type WebToGodotMessage
-  = | {
+type WebToGodotMessage =
+  | {
     type: "web_ready";
     payload: {
       source: "app";

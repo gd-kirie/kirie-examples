@@ -5,8 +5,8 @@ import "./style.css";
 
 type KirieExampleMode = "manual" | "probe";
 
-type WebToGodotMessage
-  = | {
+type WebToGodotMessage =
+  | {
     type: "web_ready";
     payload: {
       source: KirieExampleMode;
